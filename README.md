@@ -1,11 +1,11 @@
 # 🌐 Personal Portfolio
 
-🚀 Welcome to my personal portfolio repository!  
+Welcome to my personal portfolio repository!  
 This project showcases my skills, projects, and experience as a **Java Full Stack Developer**.
 
 ---
 
-## 👨‍💻 About Me
+About Me
 
 I am a passionate **Software Developer (Fresher 2025)** with strong knowledge in:
 
@@ -17,45 +17,43 @@ I am a passionate **Software Developer (Fresher 2025)** with strong knowledge in
 
 I enjoy building real-world applications, writing clean code, and continuously improving my problem-solving skills.
 
----
+Tech Stack
 
-## 🛠️ Tech Stack
-
-### 💻 Frontend
+Frontend
 - React.js
 - HTML5
 - CSS3
 - JavaScript (ES6+)
 
-### ⚙️ Backend
+Backend
 - Java
 - Spring Boot
 - REST APIs
 
-### 🗄️ Database
+Database
 - MySQL
 
-### 🔧 Tools & Technologies
+Tools & Technologies
 - Git & GitHub
 - IntelliJ IDEA
 - VS Code
 - Postman
 
 
-## 📂 Featured Projects
+Featured Projects
 
-### 📌 Student Management System
+Student Management System
 - Full Stack Web Application
 - User Registration & Login (Authentication)
 - CRUD Operations for Student Data
 - REST API integration with frontend
 
-### 🚖 TaxiGo Application
+TaxiGo Application
 - Simulates taxi booking system
 - Implements optimized logic for nearest taxi allocation
 - Fare calculation and booking management
 
-## 🚀 Features
+Features
 
 - Responsive UI Design
 - Secure Authentication System
@@ -63,11 +61,10 @@ I enjoy building real-world applications, writing clean code, and continuously i
 - RESTful API Integration
 - Real-world project implementation
 
----
 
-## ⚙️ Installation & Setup
+Installation & Setup
 
-```bash
+bash
 # Clone the repository
 git clone https://github.com/your-username/Portfolio.git
 
